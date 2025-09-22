@@ -1,0 +1,22 @@
+﻿  gameobject.cpp
+C:\Users\yiann\Documents\c++\sgg-main\Stage1\start\Stage1\Stage1\gamestate.h(3,10): error C1083: Cannot open include file: 'sgg/graphics.h': No such file or directory
+  (compiling source file 'gameobject.cpp')
+  
+  gamestate.cpp
+C:\Users\yiann\Documents\c++\sgg-main\Stage1\start\Stage1\Stage1\gamestate.h(3,10): error C1083: Cannot open include file: 'sgg/graphics.h': No such file or directory
+  (compiling source file 'gamestate.cpp')
+  
+  level.cpp
+C:\Users\yiann\Documents\c++\sgg-main\Stage1\start\Stage1\Stage1\level.h(3,10): error C1083: Cannot open include file: 'sgg/graphics.h': No such file or directory
+  (compiling source file 'level.cpp')
+  
+  main.cpp
+C:\Users\yiann\Documents\c++\sgg-main\Stage1\start\Stage1\Stage1\main.cpp(1,10): error C1083: Cannot open include file: 'sgg/graphics.h': No such file or directory
+  movingblock.cpp
+C:\Users\yiann\Documents\c++\sgg-main\Stage1\start\Stage1\Stage1\movingblock.h(4,10): error C1083: Cannot open include file: 'sgg/graphics.h': No such file or directory
+  (compiling source file 'movingblock.cpp')
+  
+  player.cpp
+C:\Users\yiann\Documents\c++\sgg-main\Stage1\start\Stage1\Stage1\player.h(4,10): error C1083: Cannot open include file: 'sgg/graphics.h': No such file or directory
+  (compiling source file 'player.cpp')
+  

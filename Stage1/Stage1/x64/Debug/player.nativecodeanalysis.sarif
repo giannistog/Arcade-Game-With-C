@@ -1,0 +1,99 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "PREfast Code Analysis",
+          "version": "14.38.33133.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///c:/users/yiann/documents/c++/sgg-main/stage1/start/stage1/stage1/player.cpp"
+          },
+          "roles": [
+            "analysisTarget"
+          ],
+          "hashes": {
+            "sha-256": "ba4e4b47b3739d1d773ad072734a9374754b42d858af69c1ae0685bdbe43e790"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/yiann/documents/c++/sgg-main/stage1/start/stage1/stage1/player.h"
+          },
+          "hashes": {
+            "sha-256": "aa24de3d644a505925ed8558ef79e27bd435663c271be6d25c04edecfe0d8844"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/yiann/documents/c++/sgg-main/stage1/start/stage1/stage1/gameobject.h"
+          },
+          "hashes": {
+            "sha-256": "83e262a3f24e62c8ac8a55d991eb22d8552fdeabc95affd043b223b3694d86c3"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/yiann/documents/c++/sgg-main/stage1/start/stage1/stage1/box.h"
+          },
+          "hashes": {
+            "sha-256": "bec8e7c7f5b74a4efdc79101818ac005d4d8e1cffb2435dca4b9cb564d53c44d"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/yiann/documents/c++/sgg-main/stage1/start/stage1/include/sgg/graphics.h"
+          },
+          "hashes": {
+            "sha-256": "68d89c7756958bc003d3e0ee5a5e68fe215542da1e1ac286e5721cdd5cde1e51"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/yiann/documents/c++/sgg-main/stage1/start/stage1/include/sgg/scancodes.h"
+          },
+          "hashes": {
+            "sha-256": "2e8fe159e8a43645f6545e2b7dd2da86ccabf363d8d9b51a5b8ed5ecc2c4ca27"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/yiann/documents/c++/sgg-main/stage1/start/stage1/stage1/gamestate.h"
+          },
+          "hashes": {
+            "sha-256": "ecfa10779ea1891e57c9bc01acf456c9d6d89265b653d73923e2616b0b8a74b2"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/yiann/documents/c++/sgg-main/stage1/start/stage1/stage1/movingblock.h"
+          },
+          "hashes": {
+            "sha-256": "eb217ade83443e437f721e185e9462116334f825a7f8c2e1c6f12a723afdd8b8"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/yiann/documents/c++/sgg-main/stage1/start/stage1/stage1/util.h"
+          },
+          "hashes": {
+            "sha-256": "156832fdcf3070b5356f32438e3114e2ea1dea2ef6298bae9eb40b74abdaead3"
+          }
+        }
+      ]
+    }
+  ]
+}
